@@ -11,15 +11,14 @@ Overviews of the POFMA legislation can be found here:
 - [POFMA in the Singapore Statutes](https://sso.agc.gov.sg/Act/POFMA2019)
 - [Singapore Legal Advice's Guide to POFMA](https://singaporelegaladvice.com/law-articles/singapore-fake-news-protection-online-falsehoods-manipulation/)
 - [Academia.sg's overview of POFMA's news coverage and their statements on POFMA](https://www.academia.sg/pofma/)
-- [POFMA'ed explainer infographic](https://pofmaed.com/explainer-what-is-pofma/)
+- [My analysis of how POFMA has been used (2019-2022)](https://www.singapore-samizdat.com/p/pofma-anti-fake-news-law)
+- [My journal article on POFMA's impact on civil society's political discourse](https://ijoc.org/index.php/ijoc/article/view/17910)
 
-POFMA'ed is a dataset which aims to record every instance of the use of this legislation, for reference by academics, media practitioners and the general public. It will be updated continually.
+POFMA'ed is a dataset which aims to record every instance of the use of this legislation, for reference by academics, media practitioners and the general public. It will be updated continually. Feedback and suggestions are greatly appreciated.
 
-This dataset began as part of a discourse analysis research assignment for my university. I have published it online because I believe it might be of interest to others who, like me, were searching for more information on the legislation's use. As a student, I would greatly appreciate any suggestions for improving this dataset.
+This dataset is maintained by [Teo Kai Xiang](https://www.kaixiang.info). If you have any comments, corrections, or suggestions, please direct them to teokaixiang@protonmail.com.
 
-This dataset is maintained by [Teo Kai Xiang](https://twitter.com/teo_kai_xiang). If you have any comments, corrections, or suggestions, please direct them to POFMAed@gmail.com
-
-This dataset is available on [POFMAed.com](https://pofmaed.com).
+This dataset is available on https://github.com/flyingkai/POFMAed.
 
 ---
 
@@ -37,7 +36,9 @@ The most recent version and past versions can be found on the dataset's Github R
 
 The POFMA'ed dataset uses the [POFMA Office Press Releases](https://www.pofmaoffice.gov.sg/media-centre/) and [Gov.sg Factually Articles](https://www.gov.sg/factually) for all data other than actor type and accessibility status. The sources used for each case are specified under the Source variables.
 
-To determine the accessibility status of each electronic communication which has been subject to POFMA legislation, the dataset uses media reports, direct sources (the electronic communication itself) or government press releases.
+These press releases and Factually articles have also been uploaded in the Github repository for ease of reference, due to an update to the POFMA Office's URL structures that rendered older links in the dataset obsolete.
+
+To determine the accessibility status of each electronic communication which has been subject to POFMA legislation, the dataset uses media reports, direct sources (the electronic communication itself) or government press releases. **Note: Accessibility status is no longer actively being reported in the dataset from 2022 onwards.**
 
 To determine the actor type for each use of POFMA, the dataset uses the target actor's self-identification, via the electronic communication subject to the POFMA usage or other communications by the target actor.
 
@@ -92,12 +93,17 @@ To determine the actor type for each use of POFMA, the dataset uses the target a
 
 **Type of Direction.** This variable records the type of POFMA direction issued, as indicated by the POFMA Office Press Release. The following categories are used.
 
-- *Part 3 Direction: Correction Direction.* According to the POFMA Office: A Correction Direction is a Direction issued to a person who has communicated a falsehood (i.e. the recipient) that affects the public interest. It requires the recipient to publish a correction notice, providing access to the correct facts. The Direction does not require the recipient to take down their post or make edits to their content, and does not impose criminal sanctions.
-- *Part 3 Direction: Stop Communication Direction.* According to the Singapore Statutes: A Stop Communication Direction is one issued to a person who communicated the subject statement in Singapore, requiring the person to stop communicating in Singapore the subject statement by the specified time.
-- *Part 4 Direction: Targeted Correction Direction.* According to the POFMA Office: A Targeted Correction Direction is a Direction issued to an Internet Intermediary (“II'), whose service was used to communicate a falsehood that affects the public interest. The Direction requires the II to communicate a correction notice by means of its service to all users in Singapore who access the falsehood through its service. This is so that users who see the falsehood on a platform also see the correction notice on that platform.
-- *Part 4 Direction: General Correction Direction.* According to the POFMA Office: A General Correction Direction is a Direction issued to prescribed Internet Intermediaries, prescribed telecom and broadcast licensees, and/or prescribed permit holders of the Newspaper and Printing Presses Act that would require them to communicate, publish, broadcast or transmit a correction notice to their users in Singapore.
+- *Part 3 Direction: Correction Direction.* According to the POFMA Office, a Correction Direction is a Direction issued to a person who has communicated a falsehood (i.e. the recipient) that affects the public interest. It requires the recipient to publish a correction notice, providing access to the correct facts. The Direction does not require the recipient to take down their post or make edits to their content, and does not impose criminal sanctions.
+- *Part 3 Direction: Stop Communication Direction.* According to the Singapore Statutes, a Stop Communication Direction is one issued to a person who communicated the subject statement in Singapore, requiring the person to stop communicating in Singapore the subject statement by the specified time.
+- *Part 4 Direction: Targeted Correction Direction.* According to the POFMA Office, a Targeted Correction Direction is a Direction issued to an Internet Intermediary (“II'), whose service was used to communicate a falsehood that affects the public interest. The Direction requires the II to communicate a correction notice by means of its service to all users in Singapore who access the falsehood through its service. This is so that users who see the falsehood on a platform also see the correction notice on that platform.
+- *Part 4 Direction: General Correction Direction.* According to the POFMA Office, a General Correction Direction is a Direction issued to prescribed Internet Intermediaries, prescribed telecom and broadcast licensees, and/or prescribed permit holders of the Newspaper and Printing Presses Act that would require them to communicate, publish, broadcast or transmit a correction notice to their users in Singapore.
+- *Part 5 Direction: Declared Online Location.* According to the Singapore Statutes, a minister may declare an online location a declared online location if it meets the following conditions: 3 or more different statements that are the subject of one or more active Part 3 Directions or Part 4 Directions, or both, have been or are being communicated in Singapore on the online location; and at least 3 of those statements had first been communicated in Singapore on the online location within 6 months before the date the Declaration is made. This may require the owner of the declared online location to communicate to users a notice that it has been subject to a declaration. Among other restrictions, a person who solicits, receives or agrees to receive any financial or other material benefit as an inducement or reward for operating a declared online location shall be guilty of an offence.
+- *Part 5 Direction: Access Blocking Order.* According to the Singapore Statutes, a minister may direct IMDA to order internet access service providers to disable access to a declared online location, after the operator of the declared online location fails to comply with one of the declaration's restrictions.
 - *Part 6 Direction: Account Restriction Direction.* According to the Singapore Statutes, the Account Restriction Direction is a Direction to counteract inauthentic online accounts and coordinated inauthentic behaviour.
 - *Access Blocking / Disabling Order.* This category covers all directions or orders which disable access to specific content, such as access blocking orders, disabling directions and disabling orders. According to the Ministry of Communications and Information: The Access Blocking Order requires internet access service providers to disable access for end-users in Singapore to the online location where the falsehood was communicated. Access Blocking Orders apply to situations of non-compliance for other directions.
+- *Print notice requirement.* As part of a correction direction, the person to whom it was issued can be required to publish a correction notice in a specified manner in a specified newspaper or other printed publication in Singapore.
+- *Conditional warning.*
+- *Charged with offence.*
 
 **Communication Description.** This variable records the electronic communication subject to this use of the POFMA legislation. 
 
@@ -145,9 +151,11 @@ The following dichotomous variables are used:
 
 > These variables describe the contents of each electronic communication subject to a use of the POFMA legislation.
 
-**Falsehoods.** This variable records the Falsehoods indicated by the Gov.sg Factually Article. If there is no corresponding Factually Article, the Falsehoods are taken from the POFMA Office Press Release.
+**Press Release Text.** This variable records the full text of the associated press release.
 
-**Additional Clarifications.** This variable records the Additional Clarifications indicated by the Gov.sg Factually Article. If there is no corresponding Factually Article, Additional Clarifications are taken from the POFMA Office Press Release.
+**Factually Text.** This variable records the full text of the associated Factually article.
+
+**NOTE: As many press releases and Factually articles contain non-textual content (images, graphics, charts), do refer to the press release and article documents enclosed.**
 
 **COVID-19 Related.** This variable records whether the communication is related to the 2019-2020 COVID-19 Outbreak, as indicated by the POFMA Office Press Release or Gov.sg Factually Article.
 
