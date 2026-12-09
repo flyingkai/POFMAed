@@ -142,7 +142,6 @@ The following dichotomous variables are used:
 - *Social Media Platform*. Entities which provide social media services. For example, this includes firms such as Facebook or Twitter.
 - *Media.* Public groups and figures that disseminate news and information to the general public. This includes print, broadcast and digital media outlets; and the journalists or other media workers associated with them.
 - *Political Group or Figure.* Public groups and figures that are engaged in activities with explicitly political and partisan goals, such as attaining public office or forming part of the government. This includes politicians and political candidates; political parties and their members; and other partisan groups.
-- *Civil Society Group or Figure.* Public groups and figures which are distinct from business and government, and are engaged in collective activism towards common interests. This includes non-governmental organisations; civil society movements; and civil society activists.
 - *Private Individual.* Individuals who are not public figures and are not explicitly affiliated with any organisation.
 
 ---
