@@ -153,6 +153,7 @@ footer li { margin-bottom: 4px; }
   <header>
     <h1>POFMA'ed Dashboard</h1>
     <p>Every recorded use of Singapore's Protection from Online Falsehoods and Manipulation Act (POFMA) in the POFMA'ed Dataset, with links to the archived press releases and Factually articles.</p>
+    <p id="updated" hidden>This dataset was last updated on <span id="updatedDate"></span>.</p>
     <div class="meta" id="meta"></div>
     <div class="units">A <i>report</i> is one press release; a <i>POFMA use</i> is one direction, order or other action; a <i>communication</i> is one distinct post, article, page or video. One report can cover several uses, and one communication can be subject to several uses (see the <a href="POFMA'ed%20Dataset%20Codebook.pdf" target="_blank" rel="noopener">codebook</a>).</div>
     <div class="units">This dataset is created and maintained by <a href="https://scholar.google.com/citations?user=a5gmHy8AAAAJ" target="_blank" rel="noopener noreferrer">Teo Kai Xiang</a>. See <a href="https://ijoc.org/index.php/ijoc/article/view/17910" target="_blank" rel="noopener noreferrer">here</a> for my journal article on civil society responses to POFMA.</div>
@@ -852,6 +853,25 @@ footer li { margin-bottom: 4px; }
     ` communications from ${fmtDate(ROWS.map(r => r.date).sort()[0])} to ${fmtDate(last)}.`);
   $("gen").textContent = fmtDate(DATA.generated);
   render();
+})();
+
+// "Last updated": the date of the latest GitHub commit that changed the dataset files.
+(async () => {
+  const repo = "flyingkai/POFMAed";
+  const files = ["POFMA'ed Dataset.xlsx", "POFMA'ed Dataset.csv"];
+  try {
+    const dates = await Promise.all(files.map(async f => {
+      const r = await fetch(`https://api.github.com/repos/${repo}/commits?path=${encodeURIComponent(f)}&per_page=1`);
+      if (!r.ok) return null;
+      const c = await r.json();
+      return c.length ? c[0].commit.committer.date : null;
+    }));
+    const latest = dates.filter(Boolean).sort().pop();
+    if (!latest) return;
+    document.getElementById("updatedDate").textContent = new Date(latest)
+      .toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Singapore" });
+    document.getElementById("updated").hidden = false;
+  } catch (e) { /* offline or rate-limited: leave the line hidden */ }
 })();
 </script>
 </body>
