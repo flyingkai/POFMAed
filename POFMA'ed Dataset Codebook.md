@@ -79,7 +79,9 @@ To determine the actor type for each use of POFMA, the dataset uses the target a
 
 **Accessibility Source.** This variable contains a link to the source used to verify the accessibility (see below) of the electronic communication subject to this usage of the POFMA legislation.
 
-**Date.** This variable records the date on which the POFMA Office or relevant Ministry issued the POFMA direction, according to the POFMA Office Press Release.
+**Date of Press Release.** This variable records the date on which the POFMA Office or relevant Ministry issued the POFMA direction, according to the POFMA Office Press Release.
+
+**Date of First Publication.** This variable records the date on which the communication subject to POFMA was first published, as stated in the report. No date (NA) is recorded when it relates to an online location (that is designated at Declared Online Location or becomes subject to access blocking). Unknown is indicated when the report does not indicate when the communication was published.
 
 **Source Access Date.** This variable records the date on which the sources named were accessed for data collection.
 
